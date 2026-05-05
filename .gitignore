@@ -1,0 +1,5 @@
+*.gz
+.DS_Store
+data/mushaf/*.gz
+data/mushaf/pages.json
+data/mushaf/pages.sha256
